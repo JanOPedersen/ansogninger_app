@@ -1,0 +1,20 @@
+name: ansogninger
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.10
+  - pip
+
+  - pip:
+      - -e .
+      - relatorio
+      - odfdo
+      - docxtpl
+      - docx2pdf
+      - lxml
+      - playwright
+      - requests
+      - pyinstaller
+      
+
